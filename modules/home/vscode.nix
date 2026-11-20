@@ -29,10 +29,13 @@
           tomoki1207.pdf
           github.copilot
           github.copilot-chat
+          anthropic.claude-code
         ];
         userSettings = {
           "workbench.colorTheme" = "Visual Studio Dark";
           "editor.wordWrap" = "on";
+          "extensions.autoCheckUpdates" = false;
+          "extensions.autoUpdate" = false;
         };
       };
     };

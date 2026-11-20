@@ -100,6 +100,7 @@
     heroic # Game Launcher
     playwright-driver.browsers # For Playwright Web Automation
     mosh # Mobile Shell
+    claude-code # AI Assistant
     (python314.withPackages (python-pkgs: with python-pkgs; [
       requests
       flask
@@ -120,6 +121,7 @@
       pyotp # For 2FA Code Generation
       playwright # For Web Automation
       pynetbox # For NetBox API Interaction
+      pywinrm # For Windows Remote Management
     ]))
   ];
   services.udev.packages = [ pkgs.heimdall ];
