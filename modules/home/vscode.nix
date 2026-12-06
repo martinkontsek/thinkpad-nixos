@@ -30,6 +30,8 @@
           github.copilot
           github.copilot-chat
           anthropic.claude-code
+          #openTofu.vscode-opentofu # not available in nixpkgs yet
+          #cweijan.vscode-office # not available in nixpkgs yet
         ];
         userSettings = {
           "workbench.colorTheme" = "Visual Studio Dark";
