@@ -101,6 +101,7 @@
     playwright-driver.browsers # For Playwright Web Automation
     mosh # Mobile Shell
     claude-code # AI Assistant
+    rapidraw # RAW Image Editor
     (python314.withPackages (python-pkgs: with python-pkgs; [
       requests
       flask
@@ -113,7 +114,7 @@
       fpdf2
       pypdf
       # pipx
-      ansible
+      ansible-core
       kivy # For Kivy GUI Framework
       kivy-garden # For Kivy GUI Builder
       qrcode # For QR Code Generation
