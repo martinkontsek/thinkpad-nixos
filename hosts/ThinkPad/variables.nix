@@ -36,7 +36,7 @@
   printEnable = true;
 
   # Set Stylix Image
-  stylixImage = ../../wallpapers/25.05.jpg;
+  stylixImage = ../../wallpapers/27.05.jpg;
   wallpaperImage = ../../wallpapers/27.05.jpg;
 
   # Set Waybar
