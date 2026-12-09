@@ -8,6 +8,7 @@
     blueman.enable = true; # Bluetooth Support
     tumbler.enable = true; # Image/video preview
     gnome.gnome-keyring.enable = true;
+    pcscd.enable = true; # Smart Card Support
 
     smartd = {
       enable =
