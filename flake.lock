@@ -68,6 +68,27 @@
         "type": "github"
       }
     },
+    "eidklient": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796895260,
+        "narHash": "sha256-rCf04R7owgwHxiKXyya/J+ygSJuM0L/Xm11wF4SauPQ=",
+        "owner": "martinkontsek",
+        "repo": "eidklient-nixos",
+        "rev": "7933214f81889e9c5b3939791f88387b395cfc42",
+        "type": "github"
+      },
+      "original": {
+        "owner": "martinkontsek",
+        "ref": "main",
+        "repo": "eidklient-nixos",
+        "type": "github"
+      }
+    },
     "firefox-gnome-theme": {
       "flake": false,
       "locked": {
@@ -226,11 +247,11 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1796832804,
-        "narHash": "sha256-Fo3oqVMgLFJmmv1F5wVxZsqYYjY6/zgbeLqfbfcf71o=",
+        "lastModified": 1796896100,
+        "narHash": "sha256-QxW/7jPCTozhW/MEk1Xs62P3k1EvENIaVd8172HUJek=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "29b8bcb2c6f3d72186d8673e87d6441a90d89bbf",
+        "rev": "4e1f442c880c5a1c286dbb77b7ce8f9ef0761918",
         "type": "github"
       },
       "original": {
@@ -301,11 +322,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796823498,
-        "narHash": "sha256-cWMHDReQQvHZ5dGXxO9rTMpoik6b1Kaeuqo7g1CYcws=",
+        "lastModified": 1796852428,
+        "narHash": "sha256-i81R+TFmC3Nk69m2Kq43Iu73Ukq4WMXnjP1nn76ArDk=",
         "owner": "notashelf",
         "repo": "nvf",
-        "rev": "00f737237fc93ad08225c7b0f7ac9a44eced8f0c",
+        "rev": "8ec53a00086e4edc7ac233eaf4c09ca34ead9907",
         "type": "github"
       },
       "original": {
@@ -316,6 +337,7 @@
     },
     "root": {
       "inputs": {
+        "eidklient": "eidklient",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "nixpkgs-custom": "nixpkgs-custom",

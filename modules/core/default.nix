@@ -2,6 +2,7 @@
   imports = [
     ./boot.nix
     ./distributed_build.nix
+    ./eidklient.nix
     ./flatpak.nix
     ./fonts.nix
     ./hardware.nix
