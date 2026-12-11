@@ -247,11 +247,11 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1796896100,
-        "narHash": "sha256-QxW/7jPCTozhW/MEk1Xs62P3k1EvENIaVd8172HUJek=",
+        "lastModified": 1796951323,
+        "narHash": "sha256-nl3XWpjq0jn9/f5+kk2QP3h8p6FVbDJ8FtVRaQsDlng=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "4e1f442c880c5a1c286dbb77b7ce8f9ef0761918",
+        "rev": "cb8c685a3fb996c5dbe6617188db196dd5889af9",
         "type": "github"
       },
       "original": {
@@ -272,22 +272,6 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.xz"
-      }
-    },
-    "nixpkgs_3": {
-      "locked": {
-        "lastModified": 1785454630,
-        "narHash": "sha256-LQy14TZp77TwbQf40gg1V3jo8FwJG0jGDkAH+zRHqg8=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "1559d3daa3ecc813a650b79375ea61b6741b8746",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
       }
     },
     "nur": {
@@ -322,11 +306,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796852428,
-        "narHash": "sha256-i81R+TFmC3Nk69m2Kq43Iu73Ukq4WMXnjP1nn76ArDk=",
+        "lastModified": 1796906548,
+        "narHash": "sha256-MFhyOkyKsMDJB/R8HGPnO3YtQ8S/iitOrsjGEmTGg+k=",
         "owner": "notashelf",
         "repo": "nvf",
-        "rev": "8ec53a00086e4edc7ac233eaf4c09ca34ead9907",
+        "rev": "df3750964626e6ff51ccf990cad4999cbf45de36",
         "type": "github"
       },
       "original": {
@@ -355,7 +339,9 @@
         "firefox-gnome-theme": "firefox-gnome-theme",
         "flake-parts": "flake-parts",
         "gnome-shell": "gnome-shell",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
         "nur": "nur",
         "systems": "systems",
         "tinted-kitty": "tinted-kitty",
@@ -366,13 +352,13 @@
       "locked": {
         "lastModified": 1796772142,
         "narHash": "sha256-36R2EmHGmBeV716Au00MlA5Jwnf3nPrmLb2u4BNghdQ=",
-        "owner": "danth",
+        "owner": "nix-community",
         "repo": "stylix",
         "rev": "e58bc9045048a20e8e69198b698924c3eac045e5",
         "type": "github"
       },
       "original": {
-        "owner": "danth",
+        "owner": "nix-community",
         "ref": "master",
         "repo": "stylix",
         "type": "github"

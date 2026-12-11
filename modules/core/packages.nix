@@ -79,7 +79,7 @@
     devenv
     yt-dlp # video downloader
     powertop # Power usage utility
-    libreoffice-fresh # Office Suite
+    libreoffice # Office Suite
     talosctl # Talos Linux control tool
     android-tools
     prusa-slicer

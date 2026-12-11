@@ -3,7 +3,7 @@
   config,
   ...
 }: {
-  imports = [inputs.nvf.homeManagerModules.default];
+  imports = [inputs.nvf.homeModules.default];
 
   programs.nvf = {
     enable = true;
@@ -181,7 +181,9 @@
 
       statusline.lualine = {
         enable = true;
-        theme = "base16";
+        # setupOpts.options.theme = "base16";
+        integrations.breadcrumbs.nvim-navic.enable = false;
+        integrations.breadcrumbs.navbuddy.enable = false;
       };
 
       autopairs.nvim-autopairs.enable = true;
@@ -226,10 +228,10 @@
         noice.enable = true;
         colorizer.enable = true;
         illuminate.enable = true;
-        breadcrumbs = {
-          enable = false;
-          navbuddy.enable = false;
-        };
+        # breadcrumbs = {
+        #   enable = false;
+        #   navbuddy.enable = false;
+        # };
         smartcolumn = {
           enable = true;
         };

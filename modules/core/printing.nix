@@ -16,9 +16,13 @@ in {
     avahi = {
       enable = true;
       nssmdns4 = true;
-      publish.enable = true;
-      publish.workstation = true;
-      publish.addresses = true;
+      settings = {
+        publish = {
+          "disable-publishing" = false;
+          "publish-workstation" = true;
+          "publish-addresses" = true;
+        };
+      };
       openFirewall = true;
     };
     ipp-usb.enable = true;

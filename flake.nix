@@ -10,7 +10,10 @@
     nixpkgs-master.url = "github:nixos/nixpkgs/master";
     nixpkgs-custom.url = "github:martinkontsek/nixpkgs/update-winbox-4.5";
     nvf.url = "github:notashelf/nvf";
-    stylix.url = "github:danth/stylix/master";
+    stylix = {
+    url = "github:nix-community/stylix/master";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
     eidklient = {
       url = "github:martinkontsek/eidklient-nixos/main";
       inputs.nixpkgs.follows = "nixpkgs";
