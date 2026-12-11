@@ -2,9 +2,6 @@
   programs.ghostty = {
     enable = true;
     package = pkgs.ghostty;
-    settings = {
-      gtk-single-instance = false;
-    };
   };
   home.file."./.config/ghostty/config".text = ''
 
@@ -78,7 +75,7 @@
     wait-after-command = false
     shell-integration = detect
     window-save-state = always
-    gtk-single-instance = true
+    gtk-single-instance = false
     unfocused-split-opacity = 0.5
     quick-terminal-position = center
     shell-integration-features = cursor,sudo,ssh-env
