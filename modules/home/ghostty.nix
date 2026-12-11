@@ -2,6 +2,9 @@
   programs.ghostty = {
     enable = true;
     package = pkgs.ghostty;
+    settings = {
+      gtk-single-instance = false;
+    };
   };
   home.file."./.config/ghostty/config".text = ''
 
